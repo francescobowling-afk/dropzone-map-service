@@ -1,38 +1,38 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-05T18:45:18.714867+00:00",
-  "lastSuccessfulDataAt": "2026-12-05T18:45:18.714867+00:00",
+  "generatedAt": "2026-12-06T00:55:41.349569+00:00",
+  "lastSuccessfulDataAt": "2026-12-06T00:55:41.349569+00:00",
   "sourceStatus": {
     "npc": {
       "ok": false,
-      "checkedAt": "2026-12-05T18:45:18.714867+00:00",
+      "checkedAt": "2026-12-06T00:55:41.349569+00:00",
       "error": "Nessuna API NPC automatica configurata; controllare npcCurated per le schede editoriali"
     },
     "map": {
       "ok": true,
-      "checkedAt": "2026-12-05T18:45:18.714867+00:00",
+      "checkedAt": "2026-12-06T00:55:41.349569+00:00",
       "count": 16
     },
     "quests": {
       "ok": true,
-      "checkedAt": "2026-12-05T18:45:18.714867+00:00",
+      "checkedAt": "2026-12-06T00:55:41.349569+00:00",
       "count": 1200
     },
     "curated": {
       "ok": true,
-      "checkedAt": "2026-12-05T18:45:18.714867+00:00",
-      "count": 14
+      "checkedAt": "2026-12-06T00:55:41.349569+00:00",
+      "count": 0
     },
     "npcCurated": {
       "ok": true,
-      "checkedAt": "2026-12-05T18:45:18.714867+00:00",
-      "count": 11,
+      "checkedAt": "2026-12-06T00:55:41.349569+00:00",
+      "count": 0,
       "mode": "schede editoriali, non feed automatico"
     },
     "hiddenCurated": {
       "ok": true,
-      "checkedAt": "2026-12-05T18:45:18.714867+00:00",
-      "count": 3
+      "checkedAt": "2026-12-06T00:55:41.349569+00:00",
+      "count": 0
     }
   },
   "items": [
@@ -8401,6 +8401,42 @@
       "sourceUrl": "https://prod.fn-api.cc/v1/quests?lang=it"
     },
     {
+      "id": "quest:quest:quest_daily_s44_extraction_02",
+      "kind": "Obiettivi",
+      "name": "Estrai spiritelli",
+      "description": "Estrai spiritelli",
+      "searchHint": "Estrai spiritelli",
+      "source": "FN Api",
+      "sourceUrl": "https://prod.fn-api.cc/v1/quests?lang=it"
+    },
+    {
+      "id": "quest:quest:quest_daily_s44_extraction_03",
+      "kind": "Obiettivi",
+      "name": "Estrai spiritelli",
+      "description": "Estrai spiritelli",
+      "searchHint": "Estrai spiritelli",
+      "source": "FN Api",
+      "sourceUrl": "https://prod.fn-api.cc/v1/quests?lang=it"
+    },
+    {
+      "id": "quest:quest:quest_daily_s44_spriteextvendingpurchasegate",
+      "kind": "Obiettivi",
+      "name": "Acquista PE da un distributore automatico di spiritelli",
+      "description": "Acquista PE da un distributore automatico di spiritelli",
+      "searchHint": "",
+      "source": "FN Api",
+      "sourceUrl": "https://prod.fn-api.cc/v1/quests?lang=it"
+    },
+    {
+      "id": "quest:quest:quest_daily_s44_spriteextvendingpurchasegate2",
+      "kind": "Obiettivi",
+      "name": "Acquista un estrattore da un distributore automatico di spiritelli",
+      "description": "Acquista un estrattore da un distributore automatico di spiritelli",
+      "searchHint": "",
+      "source": "FN Api",
+      "sourceUrl": "https://prod.fn-api.cc/v1/quests?lang=it"
+    },
+    {
       "id": "quest:quest:quest_daily_supressed_01",
       "kind": "Obiettivi",
       "name": "Danneggia giocatori, avversari o strutture",
@@ -9976,6 +10012,60 @@
       "sourceUrl": "https://prod.fn-api.cc/v1/quests?lang=it"
     },
     {
+      "id": "quest:quest:quest_endsnare_journal_flux_collect",
+      "kind": "Obiettivi",
+      "name": "Raccogli 3 lastre di metallo e 2 corde",
+      "description": "Consulta la missione nel gioco",
+      "searchHint": "",
+      "source": "FN Api",
+      "sourceUrl": "https://prod.fn-api.cc/v1/quests?lang=it"
+    },
+    {
+      "id": "quest:quest:quest_endsnare_journal_flux_morerefined",
+      "kind": "Obiettivi",
+      "name": "Raccogli 10 pietre flussanti raffinate dal processore",
+      "description": "Consulta la missione nel gioco",
+      "searchHint": "",
+      "source": "FN Api",
+      "sourceUrl": "https://prod.fn-api.cc/v1/quests?lang=it"
+    },
+    {
+      "id": "quest:quest:quest_endsnare_journal_flux_processor",
+      "kind": "Obiettivi",
+      "name": "Posiziona la Pietra flussante sulla piattaforma della raffineria",
+      "description": "Consulta la missione nel gioco",
+      "searchHint": "",
+      "source": "FN Api",
+      "sourceUrl": "https://prod.fn-api.cc/v1/quests?lang=it"
+    },
+    {
+      "id": "quest:quest:quest_endsnare_journal_flux_refined",
+      "kind": "Obiettivi",
+      "name": "Ottieni pietre flussanti riaffinate alla console",
+      "description": "Consulta la missione nel gioco",
+      "searchHint": "",
+      "source": "FN Api",
+      "sourceUrl": "https://prod.fn-api.cc/v1/quests?lang=it"
+    },
+    {
+      "id": "quest:quest:quest_endsnare_journal_flux_trade",
+      "kind": "Obiettivi",
+      "name": "Scambia pietre flussanti per risorse",
+      "description": "Consulta la missione nel gioco",
+      "searchHint": "",
+      "source": "FN Api",
+      "sourceUrl": "https://prod.fn-api.cc/v1/quests?lang=it"
+    },
+    {
+      "id": "quest:quest:quest_endsnare_journal_flux_vehicle",
+      "kind": "Obiettivi",
+      "name": "Costruisci un veicolo con un Elettro-gancio.",
+      "description": "Consulta la missione nel gioco",
+      "searchHint": "",
+      "source": "FN Api",
+      "sourceUrl": "https://prod.fn-api.cc/v1/quests?lang=it"
+    },
+    {
       "id": "quest:quest:quest_ev_dailybonusgoal_01",
       "kind": "Obiettivi",
       "name": "Completa incarichi evoluzione",
@@ -10008,6 +10098,123 @@
       "name": "Completa incarichi evoluzione",
       "description": "Completa incarichi evoluzione",
       "searchHint": "Completa incarichi evoluzione",
+      "source": "FN Api",
+      "sourceUrl": "https://prod.fn-api.cc/v1/quests?lang=it"
+    },
+    {
+      "id": "quest:quest:quest_evergreenftue_br_bonusgoal",
+      "kind": "Obiettivi",
+      "name": "Completa incarichi Campo d'addestramento",
+      "description": "Completa incarichi Campo d'addestramento",
+      "searchHint": "Completa incarichi Campo d'addestramento",
+      "source": "FN Api",
+      "sourceUrl": "https://prod.fn-api.cc/v1/quests?lang=it"
+    },
+    {
+      "id": "quest:quest:quest_evergreenftue_br_bonusgoal_cosmeticcheck",
+      "kind": "Obiettivi",
+      "name": "Cancello EvergreenFTUE",
+      "description": "Cancello EvergreenFTUE",
+      "searchHint": "Cancello EvergreenFTUE",
+      "source": "FN Api",
+      "sourceUrl": "https://prod.fn-api.cc/v1/quests?lang=it"
+    },
+    {
+      "id": "quest:quest:quest_evergreenftue_q01",
+      "kind": "Obiettivi",
+      "name": "Gioca e finisci la tua prima partita",
+      "description": "Gioca e finisci la tua prima partita",
+      "searchHint": "Gioca e finisci la tua prima partita",
+      "source": "FN Api",
+      "sourceUrl": "https://prod.fn-api.cc/v1/quests?lang=it"
+    },
+    {
+      "id": "quest:quest:quest_evergreenftue_q02",
+      "kind": "Obiettivi",
+      "name": "Esamina forzieri",
+      "description": "Esamina forzieri",
+      "searchHint": "Esamina forzieri",
+      "source": "FN Api",
+      "sourceUrl": "https://prod.fn-api.cc/v1/quests?lang=it"
+    },
+    {
+      "id": "quest:quest:quest_evergreenftue_q02_gate",
+      "kind": "Obiettivi",
+      "name": "Varco EvergreenFTUE",
+      "description": "Varco EvergreenFTUE",
+      "searchHint": "Varco EvergreenFTUE",
+      "source": "FN Api",
+      "sourceUrl": "https://prod.fn-api.cc/v1/quests?lang=it"
+    },
+    {
+      "id": "quest:quest:quest_evergreenftue_q03",
+      "kind": "Obiettivi",
+      "name": "Elimina giocatori",
+      "description": "Elimina giocatori",
+      "searchHint": "Elimina giocatori",
+      "source": "FN Api",
+      "sourceUrl": "https://prod.fn-api.cc/v1/quests?lang=it"
+    },
+    {
+      "id": "quest:quest:quest_evergreenftue_q03_gate",
+      "kind": "Obiettivi",
+      "name": "Termina una partita",
+      "description": "SempreverdeFTUE gate",
+      "searchHint": "Termina una partita",
+      "source": "FN Api",
+      "sourceUrl": "https://prod.fn-api.cc/v1/quests?lang=it"
+    },
+    {
+      "id": "quest:quest:quest_evergreenftue_q03_granter",
+      "kind": "Obiettivi",
+      "name": "EvergreenFTUE granter 03",
+      "description": "EvergreenFTUE granter 03",
+      "searchHint": "EvergreenFTUE granter 03",
+      "source": "FN Api",
+      "sourceUrl": "https://prod.fn-api.cc/v1/quests?lang=it"
+    },
+    {
+      "id": "quest:quest:quest_evergreenftue_q04",
+      "kind": "Obiettivi",
+      "name": "Raccogli oggetti epici o superiori",
+      "description": "Raccogli oggetti epici o superiori",
+      "searchHint": "Raccogli oggetti epici o superiori",
+      "source": "FN Api",
+      "sourceUrl": "https://prod.fn-api.cc/v1/quests?lang=it"
+    },
+    {
+      "id": "quest:quest:quest_evergreenftue_q04_gate",
+      "kind": "Obiettivi",
+      "name": "Gate di SempreverdeFTUE",
+      "description": "EvergreenFTUE gate",
+      "searchHint": "EvergreenFTUE gate",
+      "source": "FN Api",
+      "sourceUrl": "https://prod.fn-api.cc/v1/quests?lang=it"
+    },
+    {
+      "id": "quest:quest:quest_evergreenftue_q04_granter",
+      "kind": "Obiettivi",
+      "name": "Assegnatore EvergreenFTUE 03",
+      "description": "Assegnatore EvergreenFTUE 03",
+      "searchHint": "Assegnatore EvergreenFTUE 03",
+      "source": "FN Api",
+      "sourceUrl": "https://prod.fn-api.cc/v1/quests?lang=it"
+    },
+    {
+      "id": "quest:quest:quest_evergreenftue_q05",
+      "kind": "Obiettivi",
+      "name": "Finisci tra i migliori 10 in una partita",
+      "description": "Finisci tra i migliori 10 in una partita",
+      "searchHint": "Finisci tra i migliori 10 in una partita",
+      "source": "FN Api",
+      "sourceUrl": "https://prod.fn-api.cc/v1/quests?lang=it"
+    },
+    {
+      "id": "quest:quest:quest_evergreenftue_q05_granter",
+      "kind": "Obiettivi",
+      "name": "Assegnatore EvergreenFTUE 03",
+      "description": "Assegnatore EvergreenFTUE 03",
+      "searchHint": "Assegnatore EvergreenFTUE 03",
       "source": "FN Api",
       "sourceUrl": "https://prod.fn-api.cc/v1/quests?lang=it"
     },
@@ -10820,423 +11027,6 @@
       "searchHint": "Ottieni scudi a Borgo Bislacco o Acri Anarchici",
       "source": "FN Api",
       "sourceUrl": "https://prod.fn-api.cc/v1/quests?lang=it"
-    },
-    {
-      "id": "quest:quest:quest_figment_daily_gainshields_tiltedshores",
-      "kind": "Obiettivi",
-      "name": "Ottieni scudi a Pinnacoli Pendenti o Spiagge Snob",
-      "description": "Ottieni scudi a Pinnacoli Pendenti o Spiagge Snob",
-      "searchHint": "Ottieni scudi a Pinnacoli Pendenti o Spiagge Snob",
-      "source": "FN Api",
-      "sourceUrl": "https://prod.fn-api.cc/v1/quests?lang=it"
-    },
-    {
-      "id": "quest:quest:quest_figment_daily_gainshields_wailingdepot",
-      "kind": "Obiettivi",
-      "name": "Ottieni scudi a Scalini Scatenati o Magazzino Muffito",
-      "description": "Ottieni scudi a Scalini Scatenati o Magazzino Muffito",
-      "searchHint": "Ottieni scudi a Scalini Scatenati o Magazzino Muffito",
-      "source": "FN Api",
-      "sourceUrl": "https://prod.fn-api.cc/v1/quests?lang=it"
-    },
-    {
-      "id": "quest:quest:quest_figment_daily_headshot_scopedweapons",
-      "kind": "Obiettivi",
-      "name": "Colpisci giocatori alla testa con armi con mirino",
-      "description": "Colpisci giocatori alla testa con armi con mirino",
-      "searchHint": "Colpisci giocatori alla testa con armi con mirino",
-      "source": "FN Api",
-      "sourceUrl": "https://prod.fn-api.cc/v1/quests?lang=it"
-    },
-    {
-      "id": "quest:quest:quest_figment_daily_landbus_flushfactorymire",
-      "kind": "Obiettivi",
-      "name": "Atterra dal bus a Laboratorio della Latrina o Putrido Pantano",
-      "description": "Atterra dal bus a Laboratorio della Latrina o Putrido Pantano",
-      "searchHint": "Atterra dal bus a Laboratorio della Latrina o Putrido Pantano",
-      "source": "FN Api",
-      "sourceUrl": "https://prod.fn-api.cc/v1/quests?lang=it"
-    },
-    {
-      "id": "quest:quest:quest_figment_daily_landbus_greasyanarchy",
-      "kind": "Obiettivi",
-      "name": "Atterra dal bus a Boschetto Bisunto o Acri Anarchici",
-      "description": "Atterra dal bus a Boschetto Bisunto o Acri Anarchici",
-      "searchHint": "Atterra dal bus a Boschetto Bisunto o Acri Anarchici",
-      "source": "FN Api",
-      "sourceUrl": "https://prod.fn-api.cc/v1/quests?lang=it"
-    },
-    {
-      "id": "quest:quest:quest_figment_daily_landbus_hauntedmall",
-      "kind": "Obiettivi",
-      "name": "Atterra dal bus a Montagnole Maledette e Corso Commercio",
-      "description": "Atterra dal bus a Montagnole Maledette e Corso Commercio",
-      "searchHint": "Atterra dal bus a Montagnole Maledette e Corso Commercio",
-      "source": "FN Api",
-      "sourceUrl": "https://prod.fn-api.cc/v1/quests?lang=it"
-    },
-    {
-      "id": "quest:quest:quest_figment_daily_landbus_hauntedrow",
-      "kind": "Obiettivi",
-      "name": "Atterra dal bus a Montagnole Maledette e Corso Commercio",
-      "description": "Atterra dal bus a Montagnole Maledette e Corso Commercio",
-      "searchHint": "Atterra dal bus a Montagnole Maledette e Corso Commercio",
-      "source": "FN Api",
-      "sourceUrl": "https://prod.fn-api.cc/v1/quests?lang=it"
-    },
-    {
-      "id": "quest:quest:quest_figment_daily_landbus_junkgrove",
-      "kind": "Obiettivi",
-      "name": "Atterra dal bus a Crocevia del Ciarpame e Boschetto Bisunto",
-      "description": "Atterra dal bus a Crocevia del Ciarpame e Boschetto Bisunto",
-      "searchHint": "Atterra dal bus a Crocevia del Ciarpame e Boschetto Bisunto",
-      "source": "FN Api",
-      "sourceUrl": "https://prod.fn-api.cc/v1/quests?lang=it"
-    },
-    {
-      "id": "quest:quest:quest_figment_daily_landbus_junkpeak",
-      "kind": "Obiettivi",
-      "name": "Atterra dal bus a Crocevia del Ciarpame e Picco Polare",
-      "description": "Atterra dal bus a Crocevia del Ciarpame e Picco Polare",
-      "searchHint": "Atterra dal bus a Crocevia del Ciarpame e Picco Polare · Atterra dal bus a Rifugio Ritirato o Borgo Bislacco",
-      "source": "FN Api",
-      "sourceUrl": "https://prod.fn-api.cc/v1/quests?lang=it"
-    },
-    {
-      "id": "quest:quest:quest_figment_daily_landbus_lodgesprings",
-      "kind": "Obiettivi",
-      "name": "Atterra dal bus a Rifugio Ritirato o Borgo Bislacco",
-      "description": "Atterra dal bus a Rifugio Ritirato o Borgo Bislacco",
-      "searchHint": "Atterra dal bus a Rifugio Ritirato o Borgo Bislacco",
-      "source": "FN Api",
-      "sourceUrl": "https://prod.fn-api.cc/v1/quests?lang=it"
-    },
-    {
-      "id": "quest:quest:quest_figment_daily_landbus_miretomatotown",
-      "kind": "Obiettivi",
-      "name": "Atterra dal bus a Putrido Pantano o Tomato Town",
-      "description": "Atterra dal bus a Putrido Pantano o Tomato Town",
-      "searchHint": "Atterra dal bus a Putrido Pantano o Tomato Town",
-      "source": "FN Api",
-      "sourceUrl": "https://prod.fn-api.cc/v1/quests?lang=it"
-    },
-    {
-      "id": "quest:quest:quest_figment_daily_landbus_neolodge",
-      "kind": "Obiettivi",
-      "name": "Atterra dal bus a Città Pinnacoli e Rifugio Ritirato",
-      "description": "Atterra dal bus a Città Pinnacoli e Rifugio Ritirato",
-      "searchHint": "Atterra dal bus a Città Pinnacoli e Rifugio Ritirato",
-      "source": "FN Api",
-      "sourceUrl": "https://prod.fn-api.cc/v1/quests?lang=it"
-    },
-    {
-      "id": "quest:quest:quest_figment_daily_landbus_paradiselinks",
-      "kind": "Obiettivi",
-      "name": "Atterra dal bus a Palme Acquatiche o Laguna Languida",
-      "description": "Atterra dal bus a Palme Acquatiche o Laguna Languida",
-      "searchHint": "Atterra dal bus a Palme Acquatiche o Laguna Languida",
-      "source": "FN Api",
-      "sourceUrl": "https://prod.fn-api.cc/v1/quests?lang=it"
-    },
-    {
-      "id": "quest:quest:quest_figment_daily_landbus_pleasantfields",
-      "kind": "Obiettivi",
-      "name": "Atterra dal bus a Parco Pacifico o Lande Letali",
-      "description": "Atterra dal bus a Parco Pacifico o Lande Letali",
-      "searchHint": "Atterra dal bus a Parco Pacifico o Lande Letali",
-      "source": "FN Api",
-      "sourceUrl": "https://prod.fn-api.cc/v1/quests?lang=it"
-    },
-    {
-      "id": "quest:quest:quest_figment_daily_landbus_pressurelanding",
-      "kind": "Obiettivi",
-      "name": "Atterra dal bus a Impianto a pressione e Approdo Avventurato",
-      "description": "Atterra dal bus a Impianto a pressione e Approdo Avventurato",
-      "searchHint": "Atterra dal bus a Impianto a pressione e Approdo Avventurato",
-      "source": "FN Api",
-      "sourceUrl": "https://prod.fn-api.cc/v1/quests?lang=it"
-    },
-    {
-      "id": "quest:quest:quest_figment_daily_landbus_retaillake",
-      "kind": "Obiettivi",
-      "name": "Atterra dal bus a Corso Commercio o Sponde del Saccheggio",
-      "description": "Atterra dal bus a Corso Commercio o Sponde del Saccheggio",
-      "searchHint": "Atterra dal bus a Corso Commercio o Sponde del Saccheggio · Atterra dal bus a Corso Commercio o Bacino Bucato",
-      "source": "FN Api",
-      "sourceUrl": "https://prod.fn-api.cc/v1/quests?lang=it"
-    },
-    {
-      "id": "quest:quest:quest_figment_daily_landbus_shiftylake",
-      "kind": "Obiettivi",
-      "name": "Atterra dal bus a Condotti Confusi e Sponde del Saccheggio",
-      "description": "Atterra dal bus a Condotti Confusi e Sponde del Saccheggio",
-      "searchHint": "Atterra dal bus a Condotti Confusi e Sponde del Saccheggio",
-      "source": "FN Api",
-      "sourceUrl": "https://prod.fn-api.cc/v1/quests?lang=it"
-    },
-    {
-      "id": "quest:quest:quest_figment_daily_landbus_snobbymire",
-      "kind": "Obiettivi",
-      "name": "Atterra dal bus a Spiagge Snob e Putrido Pantano",
-      "description": "Atterra dal bus a Spiagge Snob e Putrido Pantano",
-      "searchHint": "Atterra dal bus a Spiagge Snob e Putrido Pantano",
-      "source": "FN Api",
-      "sourceUrl": "https://prod.fn-api.cc/v1/quests?lang=it"
-    },
-    {
-      "id": "quest:quest:quest_figment_daily_landbus_springsanarchy",
-      "kind": "Obiettivi",
-      "name": "Atterra dal bus a Borgo Bislacco o Acri Anarchici",
-      "description": "Atterra dal bus a Borgo Bislacco o Acri Anarchici",
-      "searchHint": "Atterra dal bus a Borgo Bislacco o Acri Anarchici",
-      "source": "FN Api",
-      "sourceUrl": "https://prod.fn-api.cc/v1/quests?lang=it"
-    },
-    {
-      "id": "quest:quest:quest_figment_daily_landbus_tiltedlodge",
-      "kind": "Obiettivi",
-      "name": "Atterra dal bus a Pinnacoli Pendenti e Rifugio Ritirato",
-      "description": "Atterra dal bus a Pinnacoli Pendenti e Rifugio Ritirato",
-      "searchHint": "Atterra dal bus a Pinnacoli Pendenti e Rifugio Ritirato",
-      "source": "FN Api",
-      "sourceUrl": "https://prod.fn-api.cc/v1/quests?lang=it"
-    },
-    {
-      "id": "quest:quest:quest_figment_daily_landbus_wailingdepot",
-      "kind": "Obiettivi",
-      "name": "Atterra dal bus a Bosco Blaterante o Sprofondo Stantio",
-      "description": "Atterra dal bus a Bosco Blaterante o Sprofondo Stantio",
-      "searchHint": "Atterra dal bus a Bosco Blaterante o Sprofondo Stantio",
-      "source": "FN Api",
-      "sourceUrl": "https://prod.fn-api.cc/v1/quests?lang=it"
-    },
-    {
-      "id": "quest:quest:quest_figment_daily_restorehealth_differentmatches",
-      "kind": "Obiettivi",
-      "name": "Ripristina salute in partite diverse",
-      "description": "Ripristina salute in partite diverse",
-      "searchHint": "Ripristina salute in partite diverse",
-      "source": "FN Api",
-      "sourceUrl": "https://prod.fn-api.cc/v1/quests?lang=it"
-    },
-    {
-      "id": "quest:quest:quest_figment_daily_search_anarchy",
-      "kind": "Obiettivi",
-      "name": "Esamina forzieri o scatole di munizioni ad Acri Anarchici",
-      "description": "Esamina forzieri o scatole di munizioni ad Acri Anarchici",
-      "searchHint": "Esamina forzieri o scatole di munizioni ad Acri Anarchici",
-      "source": "FN Api",
-      "sourceUrl": "https://prod.fn-api.cc/v1/quests?lang=it"
-    },
-    {
-      "id": "npc:treasure-2026:kasane-teto",
-      "kind": "NPC",
-      "name": "Kasane Teto",
-      "description": "Apri un Rift; cerca lungo la strada a nord-est della villa. Posizione indicativa, verificare nella partita corrente.",
-      "zoneName": "Friendship Villa",
-      "searchHint": "Treasure Hunters novembre 2026 · Attivazione Rift · Apri un Rift; cerca lungo la strada a nord-est della villa.",
-      "accuracy": "approximate",
-      "source": "Guida editoriale Beebom",
-      "sourceUrl": "https://beebom.com/fortnite-treasure-hunters-npc-location-map-services/",
-      "x": 0.32712,
-      "y": 0.87,
-      "projection": "zone-estimate",
-      "mapNote": "TAG DI ZONA: posizione approssimativa; consultare la descrizione"
-    },
-    {
-      "id": "npc:treasure-2026:cap-n-hatsune-miku",
-      "kind": "NPC",
-      "name": "Cap’n Hatsune Miku",
-      "description": "Rift; cerca sul tetto dell’edificio nella zona nord-est. Può offrire uno Sprite limitato. Posizione indicativa, verificare nella partita corrente.",
-      "zoneName": "Friendship Villa",
-      "searchHint": "Treasure Hunters novembre 2026 · Attivazione Rift · Rift; cerca sul tetto dell’edificio nella zona nord-est. Può offrire uno Sprite limitato.",
-      "accuracy": "approximate",
-      "source": "Guida editoriale Beebom",
-      "sourceUrl": "https://beebom.com/fortnite-treasure-hunters-npc-location-map-services/",
-      "x": 0.32712,
-      "y": 0.87,
-      "projection": "zone-estimate",
-      "mapNote": "TAG DI ZONA: posizione approssimativa; consultare la descrizione"
-    },
-    {
-      "id": "npc:treasure-2026:treasure-hunter-hope",
-      "kind": "NPC",
-      "name": "Treasure Hunter Hope",
-      "description": "Specialista esploratrice reclutabile; controlla gli edifici e il molo della zona. Posizione indicativa, verificare nella partita corrente.",
-      "zoneName": "Lantern Landing",
-      "searchHint": "Treasure Hunters novembre 2026 · Reclutamento specialista · Specialista esploratrice reclutabile; controlla gli edifici e il molo della zona.",
-      "accuracy": "approximate",
-      "source": "Guida editoriale Beebom",
-      "sourceUrl": "https://beebom.com/fortnite-treasure-hunters-npc-location-map-services/",
-      "x": 0.39459,
-      "y": 0.59365,
-      "projection": "zone-estimate",
-      "mapNote": "TAG DI ZONA: posizione approssimativa; consultare la descrizione"
-    },
-    {
-      "id": "npc:treasure-2026:charlotte-sensei",
-      "kind": "NPC",
-      "name": "Charlotte-Sensei",
-      "description": "Specialista rifornimenti reclutabile; controlla il molo della nave. Posizione indicativa, verificare nella partita corrente.",
-      "zoneName": "The $.$. Rocky",
-      "searchHint": "Treasure Hunters novembre 2026 · Reclutamento specialista · Specialista rifornimenti reclutabile; controlla il molo della nave.",
-      "accuracy": "approximate",
-      "source": "Guida editoriale Beebom",
-      "sourceUrl": "https://beebom.com/fortnite-treasure-hunters-npc-location-map-services/",
-      "x": 0.82522,
-      "y": 0.45433,
-      "projection": "zone-estimate",
-      "mapNote": "TAG DI ZONA: posizione approssimativa; consultare la descrizione"
-    },
-    {
-      "id": "npc:treasure-2026:buccaneer-brigand-jones",
-      "kind": "NPC",
-      "name": "Buccaneer Brigand Jones",
-      "description": "Specialista pesante reclutabile; cerca nella parte meridionale della località. Posizione indicativa, verificare nella partita corrente.",
-      "zoneName": "Windmill Village",
-      "searchHint": "Treasure Hunters novembre 2026 · Reclutamento specialista · Specialista pesante reclutabile; cerca nella parte meridionale della località.",
-      "accuracy": "approximate",
-      "source": "Guida editoriale Beebom",
-      "sourceUrl": "https://beebom.com/fortnite-treasure-hunters-npc-location-map-services/",
-      "x": 0.27448,
-      "y": 0.27044,
-      "projection": "zone-estimate",
-      "mapNote": "TAG DI ZONA: posizione approssimativa; consultare la descrizione"
-    },
-    {
-      "id": "npc:treasure-2026:kawaii-team-leader",
-      "kind": "NPC",
-      "name": "Kawaii Team Leader",
-      "description": "Specialista medico reclutabile; cerca nel complesso della fortezza. Posizione indicativa, verificare nella partita corrente.",
-      "zoneName": "Lil’ Uzi’s Stronghold",
-      "searchHint": "Treasure Hunters novembre 2026 · Reclutamento specialista · Specialista medico reclutabile; cerca nel complesso della fortezza.",
-      "accuracy": "approximate",
-      "source": "Guida editoriale Beebom",
-      "sourceUrl": "https://beebom.com/fortnite-treasure-hunters-npc-location-map-services/",
-      "x": 0.79,
-      "y": 0.24,
-      "projection": "zone-estimate",
-      "mapNote": "TAG DI ZONA: posizione approssimativa; consultare la descrizione"
-    },
-    {
-      "id": "npc:treasure-2026:nami",
-      "kind": "NPC",
-      "name": "Nami",
-      "description": "Rift; cerca sulla spiaggia a sud del villaggio. Posizione indicativa, verificare nella partita corrente.",
-      "zoneName": "Windmill Village",
-      "searchHint": "Treasure Hunters novembre 2026 · Attivazione Rift · Rift; cerca sulla spiaggia a sud del villaggio.",
-      "accuracy": "approximate",
-      "source": "Guida editoriale Beebom",
-      "sourceUrl": "https://beebom.com/fortnite-treasure-hunters-npc-location-map-services/",
-      "x": 0.27448,
-      "y": 0.27044,
-      "projection": "zone-estimate",
-      "mapNote": "TAG DI ZONA: posizione approssimativa; consultare la descrizione"
-    },
-    {
-      "id": "npc:treasure-2026:roronoa-zoro",
-      "kind": "NPC",
-      "name": "Roronoa Zoro",
-      "description": "Rift; cerca attorno al POI e segui il simbolo del dialogo nella minimappa. Posizione indicativa, verificare nella partita corrente.",
-      "zoneName": "Arlong Park",
-      "searchHint": "Treasure Hunters novembre 2026 · Attivazione Rift · Rift; cerca attorno al POI e segui il simbolo del dialogo nella minimappa.",
-      "accuracy": "approximate",
-      "source": "Guida editoriale Beebom",
-      "sourceUrl": "https://beebom.com/fortnite-treasure-hunters-npc-location-map-services/",
-      "x": 0.17478,
-      "y": 0.53234,
-      "projection": "zone-estimate",
-      "mapNote": "TAG DI ZONA: posizione approssimativa; consultare la descrizione"
-    },
-    {
-      "id": "npc:treasure-2026:monkey-d--luffy",
-      "kind": "NPC",
-      "name": "Monkey D. Luffy",
-      "description": "Rift; cerca nel centro abitato, vicino anche a Usopp. Posizione indicativa, verificare nella partita corrente.",
-      "zoneName": "Loguetown",
-      "searchHint": "Treasure Hunters novembre 2026 · Attivazione Rift · Rift; cerca nel centro abitato, vicino anche a Usopp.",
-      "accuracy": "approximate",
-      "source": "Guida editoriale Beebom",
-      "sourceUrl": "https://beebom.com/fortnite-treasure-hunters-npc-location-map-services/",
-      "x": 0.46953,
-      "y": 0.31661,
-      "projection": "zone-estimate",
-      "mapNote": "TAG DI ZONA: posizione approssimativa; consultare la descrizione"
-    },
-    {
-      "id": "npc:treasure-2026:sanji",
-      "kind": "NPC",
-      "name": "Sanji",
-      "description": "Rift; cerca nella parte orientale dell’isola più meridionale della zona. Posizione indicativa, verificare nella partita corrente.",
-      "zoneName": "Busy Bay",
-      "searchHint": "Treasure Hunters novembre 2026 · Attivazione Rift · Rift; cerca nella parte orientale dell’isola più meridionale della zona.",
-      "accuracy": "approximate",
-      "source": "Guida editoriale Beebom",
-      "sourceUrl": "https://beebom.com/fortnite-treasure-hunters-npc-location-map-services/",
-      "x": 0.80209,
-      "y": 0.23385,
-      "projection": "zone-estimate",
-      "mapNote": "TAG DI ZONA: posizione approssimativa; consultare la descrizione"
-    },
-    {
-      "id": "npc:treasure-2026:usopp",
-      "kind": "NPC",
-      "name": "Usopp",
-      "description": "Rift; cerca nel centro abitato, vicino anche a Luffy. Posizione indicativa, verificare nella partita corrente.",
-      "zoneName": "Loguetown",
-      "searchHint": "Treasure Hunters novembre 2026 · Attivazione Rift · Rift; cerca nel centro abitato, vicino anche a Luffy.",
-      "accuracy": "approximate",
-      "source": "Guida editoriale Beebom",
-      "sourceUrl": "https://beebom.com/fortnite-treasure-hunters-npc-location-map-services/",
-      "x": 0.46953,
-      "y": 0.31661,
-      "projection": "zone-estimate",
-      "mapNote": "TAG DI ZONA: posizione approssimativa; consultare la descrizione"
-    },
-    {
-      "id": "hidden:treasure-2026:puzzle-waterfall",
-      "kind": "Luoghi nascosti",
-      "name": "Stanza nascosta dietro la cascata",
-      "description": "Attraversa la cascata a est del forte, rompi il muro, passa nel varco e usa un’emote vicino al muro in fondo per aprire la stanza del bottino.",
-      "zoneName": "Fortune's Fort",
-      "searchHint": "Treasure Hunters · cerca / interagisci / completa · Attraversa la cascata a est del forte, rompi il muro, passa nel varco e usa un’emote vicino al muro in fondo per aprire la stanza del bottino.",
-      "accuracy": "approximate",
-      "source": "Guida editoriale verificata",
-      "sourceUrl": "https://beebom.com/fortnite-treasure-hunters-puzzle-guide/",
-      "x": 0.8,
-      "y": 0.24,
-      "projection": "zone-estimate",
-      "mapNote": "TAG DI ZONA: posizione approssimativa; consultare la descrizione"
-    },
-    {
-      "id": "hidden:treasure-2026:puzzle-frogs",
-      "kind": "Luoghi nascosti",
-      "name": "Enigma delle tre statue di rana",
-      "description": "A sud di Lantern Landing, nel punto chiamato Giant’s Battlefield, gira le tre statue di rana verso la struttura centrale per far comparire due forzieri rari.",
-      "zoneName": "Lantern Landing",
-      "searchHint": "Treasure Hunters · cerca / interagisci / completa · A sud di Lantern Landing, nel punto chiamato Giant’s Battlefield, gira le tre statue di rana verso la struttura centrale per far comparire due forzieri rari.",
-      "accuracy": "approximate",
-      "source": "Guida editoriale verificata",
-      "sourceUrl": "https://beebom.com/fortnite-treasure-hunters-puzzle-guide/",
-      "x": 0.39459,
-      "y": 0.59365,
-      "projection": "zone-estimate",
-      "mapNote": "TAG DI ZONA: posizione approssimativa; consultare la descrizione"
-    },
-    {
-      "id": "hidden:treasure-2026:fragment-3",
-      "kind": "Luoghi nascosti",
-      "name": "Frammento mappa 3: Friendship Villa",
-      "description": "Cerca il frammento sotto un albero di fronte al Crusty Cod, vicino alla recinzione. Missione disponibile dalla settimana del 15 novembre.",
-      "zoneName": "Friendship Villa",
-      "searchHint": "Treasure Hunters · cerca / interagisci / completa · Cerca il frammento sotto un albero di fronte al Crusty Cod, vicino alla recinzione. Missione disponibile dalla settimana del 15 novembre.",
-      "accuracy": "approximate",
-      "source": "Guida editoriale verificata",
-      "sourceUrl": "https://www.icrewplay.com/fortnite-frammenti-mappa-posizioni/",
-      "x": 0.32712,
-      "y": 0.87,
-      "projection": "zone-estimate",
-      "mapNote": "TAG DI ZONA: posizione approssimativa; consultare la descrizione"
     }
   ],
   "status": "Tag stimati segnalati come approssimativi; NON sono coordinate precise"
