@@ -1,37 +1,37 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-09T13:24:51.728957+00:00",
-  "lastSuccessfulDataAt": "2026-12-09T13:24:51.728957+00:00",
+  "generatedAt": "2026-12-09T18:54:51.025553+00:00",
+  "lastSuccessfulDataAt": "2026-12-09T18:54:51.025553+00:00",
   "sourceStatus": {
     "npc": {
       "ok": false,
-      "checkedAt": "2026-12-09T13:24:51.728957+00:00",
+      "checkedAt": "2026-12-09T18:54:51.025553+00:00",
       "error": "Nessuna API NPC automatica configurata; controllare npcCurated per le schede editoriali"
     },
     "map": {
       "ok": true,
-      "checkedAt": "2026-12-09T13:24:51.728957+00:00",
+      "checkedAt": "2026-12-09T18:54:51.025553+00:00",
       "count": 42
     },
     "quests": {
       "ok": true,
-      "checkedAt": "2026-12-09T13:24:51.728957+00:00",
+      "checkedAt": "2026-12-09T18:54:51.025553+00:00",
       "count": 1200
     },
     "curated": {
       "ok": true,
-      "checkedAt": "2026-12-09T13:24:51.728957+00:00",
+      "checkedAt": "2026-12-09T18:54:51.025553+00:00",
       "count": 0
     },
     "npcCurated": {
       "ok": true,
-      "checkedAt": "2026-12-09T13:24:51.728957+00:00",
+      "checkedAt": "2026-12-09T18:54:51.025553+00:00",
       "count": 0,
       "mode": "schede editoriali, non feed automatico"
     },
     "hiddenCurated": {
       "ok": true,
-      "checkedAt": "2026-12-09T13:24:51.728957+00:00",
+      "checkedAt": "2026-12-09T18:54:51.025553+00:00",
       "count": 0
     }
   },
@@ -8715,26 +8715,26 @@
     {
       "id": "quest:quest:quest_daily_s44_extraction_02",
       "kind": "Obiettivi",
-      "name": "Estrai spiritelli",
-      "description": "Estrai spiritelli",
-      "searchHint": "Estrai spiritelli",
+      "name": "Extract Sprites",
+      "description": "Extract Sprites",
+      "searchHint": "Extract Sprites",
       "source": "FN Api",
       "sourceUrl": "https://prod.fn-api.cc/v1/quests?lang=it"
     },
     {
       "id": "quest:quest:quest_daily_s44_extraction_03",
       "kind": "Obiettivi",
-      "name": "Estrai spiritelli",
-      "description": "Estrai spiritelli",
-      "searchHint": "Estrai spiritelli",
+      "name": "Extract Sprites",
+      "description": "Extract Sprites",
+      "searchHint": "Extract Sprites",
       "source": "FN Api",
       "sourceUrl": "https://prod.fn-api.cc/v1/quests?lang=it"
     },
     {
       "id": "quest:quest:quest_daily_s44_spriteextvendingpurchasegate",
       "kind": "Obiettivi",
-      "name": "Acquista PE da un distributore automatico di spiritelli",
-      "description": "Acquista PE da un distributore automatico di spiritelli",
+      "name": "Purchase XP from a Sprite Vending Machine",
+      "description": "Purchase XP from a Sprite Vending Machine",
       "searchHint": "",
       "source": "FN Api",
       "sourceUrl": "https://prod.fn-api.cc/v1/quests?lang=it"
@@ -8742,8 +8742,8 @@
     {
       "id": "quest:quest:quest_daily_s44_spriteextvendingpurchasegate2",
       "kind": "Obiettivi",
-      "name": "Acquista un estrattore da un distributore automatico di spiritelli",
-      "description": "Acquista un estrattore da un distributore automatico di spiritelli",
+      "name": "Purchase Extractor from a Sprite Vending Machine",
+      "description": "Purchase Extractor from a Sprite Vending Machine",
       "searchHint": "",
       "source": "FN Api",
       "sourceUrl": "https://prod.fn-api.cc/v1/quests?lang=it"
