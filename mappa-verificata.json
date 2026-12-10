@@ -1,37 +1,37 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-10T01:25:05.454870+00:00",
-  "lastSuccessfulDataAt": "2026-12-10T01:25:05.454870+00:00",
+  "generatedAt": "2026-12-10T07:45:57.016839+00:00",
+  "lastSuccessfulDataAt": "2026-12-10T07:45:57.016839+00:00",
   "sourceStatus": {
     "npc": {
       "ok": false,
-      "checkedAt": "2026-12-10T01:25:05.454870+00:00",
+      "checkedAt": "2026-12-10T07:45:57.016839+00:00",
       "error": "Nessuna API NPC automatica configurata; controllare npcCurated per le schede editoriali"
     },
     "map": {
       "ok": true,
-      "checkedAt": "2026-12-10T01:25:05.454870+00:00",
+      "checkedAt": "2026-12-10T07:45:57.016839+00:00",
       "count": 42
     },
     "quests": {
       "ok": true,
-      "checkedAt": "2026-12-10T01:25:05.454870+00:00",
+      "checkedAt": "2026-12-10T07:45:57.016839+00:00",
       "count": 1200
     },
     "curated": {
       "ok": true,
-      "checkedAt": "2026-12-10T01:25:05.454870+00:00",
+      "checkedAt": "2026-12-10T07:45:57.016839+00:00",
       "count": 0
     },
     "npcCurated": {
       "ok": true,
-      "checkedAt": "2026-12-10T01:25:05.454870+00:00",
+      "checkedAt": "2026-12-10T07:45:57.016839+00:00",
       "count": 0,
       "mode": "schede editoriali, non feed automatico"
     },
     "hiddenCurated": {
       "ok": true,
-      "checkedAt": "2026-12-10T01:25:05.454870+00:00",
+      "checkedAt": "2026-12-10T07:45:57.016839+00:00",
       "count": 0
     }
   },
@@ -8715,26 +8715,26 @@
     {
       "id": "quest:quest:quest_daily_s44_extraction_02",
       "kind": "Obiettivi",
-      "name": "Extract Sprites",
-      "description": "Extract Sprites",
-      "searchHint": "Extract Sprites",
+      "name": "Estrai spiritelli",
+      "description": "Estrai spiritelli",
+      "searchHint": "Estrai spiritelli",
       "source": "FN Api",
       "sourceUrl": "https://prod.fn-api.cc/v1/quests?lang=it"
     },
     {
       "id": "quest:quest:quest_daily_s44_extraction_03",
       "kind": "Obiettivi",
-      "name": "Extract Sprites",
-      "description": "Extract Sprites",
-      "searchHint": "Extract Sprites",
+      "name": "Estrai spiritelli",
+      "description": "Estrai spiritelli",
+      "searchHint": "Estrai spiritelli",
       "source": "FN Api",
       "sourceUrl": "https://prod.fn-api.cc/v1/quests?lang=it"
     },
     {
       "id": "quest:quest:quest_daily_s44_spriteextvendingpurchasegate",
       "kind": "Obiettivi",
-      "name": "Purchase XP from a Sprite Vending Machine",
-      "description": "Purchase XP from a Sprite Vending Machine",
+      "name": "Acquista PE da un distributore automatico di spiritelli",
+      "description": "Acquista PE da un distributore automatico di spiritelli",
       "searchHint": "",
       "source": "FN Api",
       "sourceUrl": "https://prod.fn-api.cc/v1/quests?lang=it"
@@ -8742,8 +8742,8 @@
     {
       "id": "quest:quest:quest_daily_s44_spriteextvendingpurchasegate2",
       "kind": "Obiettivi",
-      "name": "Purchase Extractor from a Sprite Vending Machine",
-      "description": "Purchase Extractor from a Sprite Vending Machine",
+      "name": "Acquista un estrattore da un distributore automatico di spiritelli",
+      "description": "Acquista un estrattore da un distributore automatico di spiritelli",
       "searchHint": "",
       "source": "FN Api",
       "sourceUrl": "https://prod.fn-api.cc/v1/quests?lang=it"
@@ -10326,7 +10326,7 @@
     {
       "id": "quest:quest:quest_endsnare_journal_flux_collect",
       "kind": "Obiettivi",
-      "name": "Raccogli 3 lastre di metallo e 2 corde",
+      "name": "Raccogli 3 lastre di metallo e 2 pezzi di spago",
       "description": "Consulta la missione nel gioco",
       "searchHint": "",
       "source": "FN Api",
@@ -10353,7 +10353,7 @@
     {
       "id": "quest:quest:quest_endsnare_journal_flux_refined",
       "kind": "Obiettivi",
-      "name": "Ottieni pietre flussanti riaffinate alla console",
+      "name": "Ottieni pietre flussanti raffinate presso la console",
       "description": "Consulta la missione nel gioco",
       "searchHint": "",
       "source": "FN Api",
