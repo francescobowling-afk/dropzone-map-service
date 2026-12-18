@@ -1,37 +1,37 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-17T18:35:07.114965+00:00",
-  "lastSuccessfulDataAt": "2026-12-17T18:35:07.114965+00:00",
+  "generatedAt": "2026-12-18T00:44:40.869570+00:00",
+  "lastSuccessfulDataAt": "2026-12-18T00:44:40.869570+00:00",
   "sourceStatus": {
     "npc": {
       "ok": false,
-      "checkedAt": "2026-12-17T18:35:07.114965+00:00",
+      "checkedAt": "2026-12-18T00:44:40.869570+00:00",
       "error": "Nessuna API NPC automatica configurata; controllare npcCurated per le schede editoriali"
     },
     "map": {
-      "ok": true,
-      "checkedAt": "2026-12-17T18:35:07.114965+00:00",
-      "count": 42
+      "ok": false,
+      "checkedAt": "2026-12-18T00:44:40.869570+00:00",
+      "error": "HTTP Error 503: Service Unavailable"
     },
     "quests": {
       "ok": true,
-      "checkedAt": "2026-12-17T18:35:07.114965+00:00",
+      "checkedAt": "2026-12-18T00:44:40.869570+00:00",
       "count": 1200
     },
     "curated": {
       "ok": true,
-      "checkedAt": "2026-12-17T18:35:07.114965+00:00",
+      "checkedAt": "2026-12-18T00:44:40.869570+00:00",
       "count": 0
     },
     "npcCurated": {
       "ok": true,
-      "checkedAt": "2026-12-17T18:35:07.114965+00:00",
+      "checkedAt": "2026-12-18T00:44:40.869570+00:00",
       "count": 0,
       "mode": "schede editoriali, non feed automatico"
     },
     "hiddenCurated": {
       "ok": true,
-      "checkedAt": "2026-12-17T18:35:07.114965+00:00",
+      "checkedAt": "2026-12-18T00:44:40.869570+00:00",
       "count": 0
     }
   },
@@ -8715,26 +8715,26 @@
     {
       "id": "quest:quest:quest_daily_s44_extraction_02",
       "kind": "Obiettivi",
-      "name": "Extract Sprites",
-      "description": "Extract Sprites",
-      "searchHint": "Extract Sprites",
+      "name": "Estrai spiritelli",
+      "description": "Estrai spiritelli",
+      "searchHint": "Estrai spiritelli",
       "source": "FN Api",
       "sourceUrl": "https://prod.fn-api.cc/v1/quests?lang=it"
     },
     {
       "id": "quest:quest:quest_daily_s44_extraction_03",
       "kind": "Obiettivi",
-      "name": "Extract Sprites",
-      "description": "Extract Sprites",
-      "searchHint": "Extract Sprites",
+      "name": "Estrai spiritelli",
+      "description": "Estrai spiritelli",
+      "searchHint": "Estrai spiritelli",
       "source": "FN Api",
       "sourceUrl": "https://prod.fn-api.cc/v1/quests?lang=it"
     },
     {
       "id": "quest:quest:quest_daily_s44_spriteextvendingpurchasegate",
       "kind": "Obiettivi",
-      "name": "Purchase XP from a Sprite Vending Machine",
-      "description": "Purchase XP from a Sprite Vending Machine",
+      "name": "Acquista PE da un distributore automatico di spiritelli",
+      "description": "Acquista PE da un distributore automatico di spiritelli",
       "searchHint": "",
       "source": "FN Api",
       "sourceUrl": "https://prod.fn-api.cc/v1/quests?lang=it"
@@ -8742,8 +8742,8 @@
     {
       "id": "quest:quest:quest_daily_s44_spriteextvendingpurchasegate2",
       "kind": "Obiettivi",
-      "name": "Purchase Extractor from a Sprite Vending Machine",
-      "description": "Purchase Extractor from a Sprite Vending Machine",
+      "name": "Acquista un estrattore da un distributore automatico di spiritelli",
+      "description": "Acquista un estrattore da un distributore automatico di spiritelli",
       "searchHint": "",
       "source": "FN Api",
       "sourceUrl": "https://prod.fn-api.cc/v1/quests?lang=it"
@@ -9555,6 +9555,78 @@
       "name": "Completa una sola partita in Gara di velocità (ripetibile)",
       "description": "Completa una sola partita in Gara di velocità (ripetibile)",
       "searchHint": "Completa una sola partita in Gara di velocità (ripetibile)",
+      "source": "FN Api",
+      "sourceUrl": "https://prod.fn-api.cc/v1/quests?lang=it"
+    },
+    {
+      "id": "quest:quest:quest_diaryflash_progression_q01",
+      "kind": "Obiettivi",
+      "name": "Ottieni punti Mascotte con Maestro Shifu",
+      "description": "Ottieni punti Mascotte con Maestro Shifu",
+      "searchHint": "Ottieni punti Mascotte con Maestro Shifu",
+      "source": "FN Api",
+      "sourceUrl": "https://prod.fn-api.cc/v1/quests?lang=it"
+    },
+    {
+      "id": "quest:quest:quest_diaryflash_progression_q02",
+      "kind": "Obiettivi",
+      "name": "Ottieni punti Mascotte con Maestro Shifu",
+      "description": "Ottieni punti Mascotte con Maestro Shifu",
+      "searchHint": "Ottieni punti Mascotte con Maestro Shifu",
+      "source": "FN Api",
+      "sourceUrl": "https://prod.fn-api.cc/v1/quests?lang=it"
+    },
+    {
+      "id": "quest:quest:quest_diaryflash_progression_q03",
+      "kind": "Obiettivi",
+      "name": "Ottieni punti Mascotte con Maestro Shifu",
+      "description": "Ottieni punti Mascotte con Maestro Shifu",
+      "searchHint": "Ottieni punti Mascotte con Maestro Shifu",
+      "source": "FN Api",
+      "sourceUrl": "https://prod.fn-api.cc/v1/quests?lang=it"
+    },
+    {
+      "id": "quest:quest:quest_diaryflash_progression_q04",
+      "kind": "Obiettivi",
+      "name": "Ottieni punti Mascotte con Maestro Shifu",
+      "description": "Ottieni punti Mascotte con Maestro Shifu",
+      "searchHint": "Ottieni punti Mascotte con Maestro Shifu",
+      "source": "FN Api",
+      "sourceUrl": "https://prod.fn-api.cc/v1/quests?lang=it"
+    },
+    {
+      "id": "quest:quest:quest_diaryflash_vopunchcard_q01",
+      "kind": "Obiettivi",
+      "name": "Completa gli incarichi Maestro Shifu",
+      "description": "Completa gli incarichi Maestro Shifu",
+      "searchHint": "Completa gli incarichi Maestro Shifu",
+      "source": "FN Api",
+      "sourceUrl": "https://prod.fn-api.cc/v1/quests?lang=it"
+    },
+    {
+      "id": "quest:quest:quest_diaryflash_vopunchcard_q02",
+      "kind": "Obiettivi",
+      "name": "Completa gli incarichi Maestro Shifu",
+      "description": "Completa gli incarichi Maestro Shifu",
+      "searchHint": "Completa gli incarichi Maestro Shifu",
+      "source": "FN Api",
+      "sourceUrl": "https://prod.fn-api.cc/v1/quests?lang=it"
+    },
+    {
+      "id": "quest:quest:quest_diaryflash_vopunchcard_q03",
+      "kind": "Obiettivi",
+      "name": "Completa gli incarichi Maestro Shifu",
+      "description": "Completa gli incarichi Maestro Shifu",
+      "searchHint": "Completa gli incarichi Maestro Shifu",
+      "source": "FN Api",
+      "sourceUrl": "https://prod.fn-api.cc/v1/quests?lang=it"
+    },
+    {
+      "id": "quest:quest:quest_diaryflash_vopunchcard_q04",
+      "kind": "Obiettivi",
+      "name": "Completa gli incarichi Maestro Shifu",
+      "description": "Completa gli incarichi Maestro Shifu",
+      "searchHint": "Completa gli incarichi Maestro Shifu",
       "source": "FN Api",
       "sourceUrl": "https://prod.fn-api.cc/v1/quests?lang=it"
     },
@@ -10371,7 +10443,7 @@
     {
       "id": "quest:quest:quest_endsnare_journal_flux_vehicle",
       "kind": "Obiettivi",
-      "name": "Costruisci un veicolo con un Elettro-gancio.",
+      "name": "Costruisci un veicolo con un Elettro-gancio",
       "description": "Consulta la missione nel gioco",
       "searchHint": "",
       "source": "FN Api",
@@ -11265,78 +11337,6 @@
       "name": "Ottieni scudi a Putrido Pantano o Tomato Town",
       "description": "Ottieni scudi a Putrido Pantano o Tomato Town",
       "searchHint": "Ottieni scudi a Putrido Pantano o Tomato Town",
-      "source": "FN Api",
-      "sourceUrl": "https://prod.fn-api.cc/v1/quests?lang=it"
-    },
-    {
-      "id": "quest:quest:quest_figment_daily_gainshields_neoshores",
-      "kind": "Obiettivi",
-      "name": "Ottieni scudi a Città Pinnacoli o Spiagge Snob",
-      "description": "Ottieni scudi a Città Pinnacoli o Spiagge Snob",
-      "searchHint": "Ottieni scudi a Città Pinnacoli o Spiagge Snob",
-      "source": "FN Api",
-      "sourceUrl": "https://prod.fn-api.cc/v1/quests?lang=it"
-    },
-    {
-      "id": "quest:quest:quest_figment_daily_gainshields_paradiselinks",
-      "kind": "Obiettivi",
-      "name": "Ottieni scudi a Palme Acquatiche o Laguna Languida",
-      "description": "Ottieni scudi a Palme Acquatiche o Laguna Languida",
-      "searchHint": "Ottieni scudi a Palme Acquatiche o Laguna Languida",
-      "source": "FN Api",
-      "sourceUrl": "https://prod.fn-api.cc/v1/quests?lang=it"
-    },
-    {
-      "id": "quest:quest:quest_figment_daily_gainshields_pleasantfields",
-      "kind": "Obiettivi",
-      "name": "Ottieni scudi a Parco Pacifico o Lande Letali",
-      "description": "Ottieni scudi a Parco Pacifico o Lande Letali",
-      "searchHint": "Ottieni scudi a Parco Pacifico o Lande Letali",
-      "source": "FN Api",
-      "sourceUrl": "https://prod.fn-api.cc/v1/quests?lang=it"
-    },
-    {
-      "id": "quest:quest:quest_figment_daily_gainshields_retaillake",
-      "kind": "Obiettivi",
-      "name": "Ottieni scudi a Corso Commercio o Sponde del Saccheggio",
-      "description": "Ottieni scudi a Corso Commercio o Sponde del Saccheggio",
-      "searchHint": "Ottieni scudi a Corso Commercio o Sponde del Saccheggio",
-      "source": "FN Api",
-      "sourceUrl": "https://prod.fn-api.cc/v1/quests?lang=it"
-    },
-    {
-      "id": "quest:quest:quest_figment_daily_gainshields_riskylanding",
-      "kind": "Obiettivi",
-      "name": "Ottieni scudi a Rapide Rischiose o ad Approdo Avventurato",
-      "description": "Ottieni scudi a Rapide Rischiose o ad Approdo Avventurato",
-      "searchHint": "Ottieni scudi a Rapide Rischiose o ad Approdo Avventurato",
-      "source": "FN Api",
-      "sourceUrl": "https://prod.fn-api.cc/v1/quests?lang=it"
-    },
-    {
-      "id": "quest:quest:quest_figment_daily_gainshields_shiftyacres",
-      "kind": "Obiettivi",
-      "name": "Ottieni scudi a Condotti Confusi o Acri Anarchici",
-      "description": "Ottieni scudi a Condotti Confusi o Acri Anarchici",
-      "searchHint": "Ottieni scudi a Condotti Confusi o Acri Anarchici",
-      "source": "FN Api",
-      "sourceUrl": "https://prod.fn-api.cc/v1/quests?lang=it"
-    },
-    {
-      "id": "quest:quest:quest_figment_daily_gainshields_snobbyfields",
-      "kind": "Obiettivi",
-      "name": "Ottieni scudi a Spiagge Snob o Lande Letali",
-      "description": "Ottieni scudi a Spiagge Snob o Lande Letali",
-      "searchHint": "Ottieni scudi a Spiagge Snob o Lande Letali",
-      "source": "FN Api",
-      "sourceUrl": "https://prod.fn-api.cc/v1/quests?lang=it"
-    },
-    {
-      "id": "quest:quest:quest_figment_daily_gainshields_springsanarchy",
-      "kind": "Obiettivi",
-      "name": "Ottieni scudi a Borgo Bislacco o Acri Anarchici",
-      "description": "Ottieni scudi a Borgo Bislacco o Acri Anarchici",
-      "searchHint": "Ottieni scudi a Borgo Bislacco o Acri Anarchici",
       "source": "FN Api",
       "sourceUrl": "https://prod.fn-api.cc/v1/quests?lang=it"
     }
