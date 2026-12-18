@@ -1,37 +1,37 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-18T00:44:40.869570+00:00",
-  "lastSuccessfulDataAt": "2026-12-18T00:44:40.869570+00:00",
+  "generatedAt": "2026-12-18T06:46:22.633543+00:00",
+  "lastSuccessfulDataAt": "2026-12-18T06:46:22.633543+00:00",
   "sourceStatus": {
     "npc": {
       "ok": false,
-      "checkedAt": "2026-12-18T00:44:40.869570+00:00",
+      "checkedAt": "2026-12-18T06:46:22.633543+00:00",
       "error": "Nessuna API NPC automatica configurata; controllare npcCurated per le schede editoriali"
     },
     "map": {
-      "ok": false,
-      "checkedAt": "2026-12-18T00:44:40.869570+00:00",
-      "error": "HTTP Error 503: Service Unavailable"
+      "ok": true,
+      "checkedAt": "2026-12-18T06:46:22.633543+00:00",
+      "count": 44
     },
     "quests": {
       "ok": true,
-      "checkedAt": "2026-12-18T00:44:40.869570+00:00",
+      "checkedAt": "2026-12-18T06:46:22.633543+00:00",
       "count": 1200
     },
     "curated": {
       "ok": true,
-      "checkedAt": "2026-12-18T00:44:40.869570+00:00",
+      "checkedAt": "2026-12-18T06:46:22.633543+00:00",
       "count": 0
     },
     "npcCurated": {
       "ok": true,
-      "checkedAt": "2026-12-18T00:44:40.869570+00:00",
+      "checkedAt": "2026-12-18T06:46:22.633543+00:00",
       "count": 0,
       "mode": "schede editoriali, non feed automatico"
     },
     "hiddenCurated": {
       "ok": true,
-      "checkedAt": "2026-12-18T00:44:40.869570+00:00",
+      "checkedAt": "2026-12-18T06:46:22.633543+00:00",
       "count": 0
     }
   },
@@ -277,6 +277,18 @@
       "y": 0.41289
     },
     {
+      "id": "poi:Athena.Location.POI.Generic.15",
+      "kind": "Location",
+      "name": "Crackshot's Cabin",
+      "description": "Punto d’interesse riportato da Fortnite-API",
+      "source": "Fortnite-API",
+      "sourceUrl": "https://fortnite-api.com/v1/map",
+      "accuracy": "approximate",
+      "projection": "poi-bounds-estimate",
+      "x": 0.64869,
+      "y": 0.60915
+    },
+    {
       "id": "poi:Athena.Location.UnNamedPOI.Landmark.15",
       "kind": "Location",
       "name": "Terra-Bull Tractors",
@@ -334,7 +346,7 @@
       "accuracy": "approximate",
       "projection": "poi-bounds-estimate",
       "x": 0.85896,
-      "y": 0.50164
+      "y": 0.50904
     },
     {
       "id": "poi:Athena.Location.POI.Generic.13",
@@ -383,6 +395,18 @@
       "projection": "poi-bounds-estimate",
       "x": 0.44408,
       "y": 0.59344
+    },
+    {
+      "id": "poi:Athena.Location.UnNamedPOI.Landmark.29",
+      "kind": "Location",
+      "name": "Infinity Vault",
+      "description": "Punto d’interesse riportato da Fortnite-API",
+      "source": "Fortnite-API",
+      "sourceUrl": "https://fortnite-api.com/v1/map",
+      "accuracy": "approximate",
+      "projection": "poi-bounds-estimate",
+      "x": 0.24789,
+      "y": 0.55433
     },
     {
       "id": "poi:Athena.Location.UnNamedPOI.Landmark.06",
@@ -514,7 +538,7 @@
       "accuracy": "approximate",
       "projection": "poi-bounds-estimate",
       "x": 0.67806,
-      "y": 0.49467
+      "y": 0.48727
     },
     {
       "id": "poi:Athena.Location.UnNamedPOI.Landmark.19",
@@ -6139,6 +6163,78 @@
       "sourceUrl": "https://prod.fn-api.cc/v1/quests?lang=it"
     },
     {
+      "id": "quest:quest:quest_burrowhefty_progression_q01",
+      "kind": "Obiettivi",
+      "name": "Ottieni punti Mascotte con Gatto",
+      "description": "Ottieni punti Mascotte con Gatto",
+      "searchHint": "Ottieni punti Mascotte con Gatto",
+      "source": "FN Api",
+      "sourceUrl": "https://prod.fn-api.cc/v1/quests?lang=it"
+    },
+    {
+      "id": "quest:quest:quest_burrowhefty_progression_q02",
+      "kind": "Obiettivi",
+      "name": "Ottieni punti Mascotte con Gatto",
+      "description": "Ottieni punti Mascotte con Gatto",
+      "searchHint": "Ottieni punti Mascotte con Gatto",
+      "source": "FN Api",
+      "sourceUrl": "https://prod.fn-api.cc/v1/quests?lang=it"
+    },
+    {
+      "id": "quest:quest:quest_burrowhefty_progression_q03",
+      "kind": "Obiettivi",
+      "name": "Ottieni punti Mascotte con Gatto",
+      "description": "Ottieni punti Mascotte con Gatto",
+      "searchHint": "Ottieni punti Mascotte con Gatto",
+      "source": "FN Api",
+      "sourceUrl": "https://prod.fn-api.cc/v1/quests?lang=it"
+    },
+    {
+      "id": "quest:quest:quest_burrowhefty_progression_q04",
+      "kind": "Obiettivi",
+      "name": "Ottieni punti Mascotte con Gatto",
+      "description": "Ottieni punti Mascotte con Gatto",
+      "searchHint": "Ottieni punti Mascotte con Gatto",
+      "source": "FN Api",
+      "sourceUrl": "https://prod.fn-api.cc/v1/quests?lang=it"
+    },
+    {
+      "id": "quest:quest:quest_burrowhefty_vopunchcard_q01",
+      "kind": "Obiettivi",
+      "name": "Completa incarichi Gatto",
+      "description": "Completa incarichi Gatto",
+      "searchHint": "Completa incarichi Gatto",
+      "source": "FN Api",
+      "sourceUrl": "https://prod.fn-api.cc/v1/quests?lang=it"
+    },
+    {
+      "id": "quest:quest:quest_burrowhefty_vopunchcard_q02",
+      "kind": "Obiettivi",
+      "name": "Completa incarichi Gatto",
+      "description": "Completa incarichi Gatto",
+      "searchHint": "Completa incarichi Gatto",
+      "source": "FN Api",
+      "sourceUrl": "https://prod.fn-api.cc/v1/quests?lang=it"
+    },
+    {
+      "id": "quest:quest:quest_burrowhefty_vopunchcard_q03",
+      "kind": "Obiettivi",
+      "name": "Completa incarichi Gatto",
+      "description": "Completa incarichi Gatto",
+      "searchHint": "Completa incarichi Gatto",
+      "source": "FN Api",
+      "sourceUrl": "https://prod.fn-api.cc/v1/quests?lang=it"
+    },
+    {
+      "id": "quest:quest:quest_burrowhefty_vopunchcard_q04",
+      "kind": "Obiettivi",
+      "name": "Completa incarichi Gatto",
+      "description": "Completa incarichi Gatto",
+      "searchHint": "Completa incarichi Gatto",
+      "source": "FN Api",
+      "sourceUrl": "https://prod.fn-api.cc/v1/quests?lang=it"
+    },
+    {
       "id": "quest:quest:quest_cacaolynx_progression_q01",
       "kind": "Obiettivi",
       "name": "Ottieni punti Mascotte con Rush (Mega Man)",
@@ -10398,7 +10494,7 @@
     {
       "id": "quest:quest:quest_endsnare_journal_flux_collect",
       "kind": "Obiettivi",
-      "name": "Raccogli 3 lastre di metallo e 2 corde",
+      "name": "Raccogli 3 lastre di metallo e 2 pezzi di spago",
       "description": "Consulta la missione nel gioco",
       "searchHint": "",
       "source": "FN Api",
@@ -10416,7 +10512,7 @@
     {
       "id": "quest:quest:quest_endsnare_journal_flux_processor",
       "kind": "Obiettivi",
-      "name": "Posiziona la Pietra flussante sulla piattaforma della raffineria",
+      "name": "Posiziona la pietra flussante sulla piattaforma della raffineria",
       "description": "Consulta la missione nel gioco",
       "searchHint": "",
       "source": "FN Api",
@@ -10425,7 +10521,7 @@
     {
       "id": "quest:quest:quest_endsnare_journal_flux_refined",
       "kind": "Obiettivi",
-      "name": "Ottieni pietre flussanti riaffinate alla console",
+      "name": "Ottieni pietre flussanti raffinate presso la console",
       "description": "Consulta la missione nel gioco",
       "searchHint": "",
       "source": "FN Api",
@@ -10434,7 +10530,7 @@
     {
       "id": "quest:quest:quest_endsnare_journal_flux_trade",
       "kind": "Obiettivi",
-      "name": "Scambia pietre flussanti per risorse",
+      "name": "Scambia pietre flussanti con risorse",
       "description": "Consulta la missione nel gioco",
       "searchHint": "",
       "source": "FN Api",
@@ -11265,78 +11361,6 @@
       "name": "Ottieni scudi a Laboratorio della Latrina o Putrido Pantano",
       "description": "Ottieni scudi a Laboratorio della Latrina o Putrido Pantano",
       "searchHint": "Ottieni scudi a Laboratorio della Latrina o Putrido Pantano",
-      "source": "FN Api",
-      "sourceUrl": "https://prod.fn-api.cc/v1/quests?lang=it"
-    },
-    {
-      "id": "quest:quest:quest_figment_daily_gainshields_greasyanarchy",
-      "kind": "Obiettivi",
-      "name": "Ottieni scudi a Boschetto Bisunto o Acri Anarchici",
-      "description": "Ottieni scudi a Boschetto Bisunto o Acri Anarchici",
-      "searchHint": "Ottieni scudi a Boschetto Bisunto o Acri Anarchici",
-      "source": "FN Api",
-      "sourceUrl": "https://prod.fn-api.cc/v1/quests?lang=it"
-    },
-    {
-      "id": "quest:quest:quest_figment_daily_gainshields_hauntedfactory",
-      "kind": "Obiettivi",
-      "name": "Ottieni scudi a Montagnole Maledette o Laboratorio della Latrina",
-      "description": "Ottieni scudi a Montagnole Maledette o Laboratorio della Latrina",
-      "searchHint": "Ottieni scudi a Montagnole Maledette o Laboratorio della Latrina",
-      "source": "FN Api",
-      "sourceUrl": "https://prod.fn-api.cc/v1/quests?lang=it"
-    },
-    {
-      "id": "quest:quest:quest_figment_daily_gainshields_hauntedhamlet",
-      "kind": "Obiettivi",
-      "name": "Ottieni scudi a Montagnole Maledette o Borgallegro",
-      "description": "Ottieni scudi a Montagnole Maledette o Borgallegro",
-      "searchHint": "Ottieni scudi a Montagnole Maledette o Borgallegro",
-      "source": "FN Api",
-      "sourceUrl": "https://prod.fn-api.cc/v1/quests?lang=it"
-    },
-    {
-      "id": "quest:quest:quest_figment_daily_gainshields_lodgesprings",
-      "kind": "Obiettivi",
-      "name": "Ottieni scudi a Rifugio Ritirato o Borgo Bislacco",
-      "description": "Ottieni scudi a Rifugio Ritirato o Borgo Bislacco",
-      "searchHint": "Ottieni scudi a Rifugio Ritirato o Borgo Bislacco",
-      "source": "FN Api",
-      "sourceUrl": "https://prod.fn-api.cc/v1/quests?lang=it"
-    },
-    {
-      "id": "quest:quest:quest_figment_daily_gainshields_lonelyjunction",
-      "kind": "Obiettivi",
-      "name": "Ottieni scudi a Rifugio Ritirato o Crocevia del Ciarpame",
-      "description": "Ottieni scudi a Rifugio Ritirato o Crocevia del Ciarpame",
-      "searchHint": "Ottieni scudi a Rifugio Ritirato o Crocevia del Ciarpame",
-      "source": "FN Api",
-      "sourceUrl": "https://prod.fn-api.cc/v1/quests?lang=it"
-    },
-    {
-      "id": "quest:quest:quest_figment_daily_gainshields_luckylanding",
-      "kind": "Obiettivi",
-      "name": "Ottieni scudi ad Approdo avventurato",
-      "description": "Ottieni scudi ad Approdo avventurato",
-      "searchHint": "Ottieni scudi ad Approdo avventurato",
-      "source": "FN Api",
-      "sourceUrl": "https://prod.fn-api.cc/v1/quests?lang=it"
-    },
-    {
-      "id": "quest:quest:quest_figment_daily_gainshields_megalake",
-      "kind": "Obiettivi",
-      "name": "Ottieni scudi a Corso Commercio o Sponde del Saccheggio",
-      "description": "Ottieni scudi a Corso Commercio o Sponde del Saccheggio",
-      "searchHint": "Ottieni scudi a Corso Commercio o Sponde del Saccheggio",
-      "source": "FN Api",
-      "sourceUrl": "https://prod.fn-api.cc/v1/quests?lang=it"
-    },
-    {
-      "id": "quest:quest:quest_figment_daily_gainshields_miretomatotown",
-      "kind": "Obiettivi",
-      "name": "Ottieni scudi a Putrido Pantano o Tomato Town",
-      "description": "Ottieni scudi a Putrido Pantano o Tomato Town",
-      "searchHint": "Ottieni scudi a Putrido Pantano o Tomato Town",
       "source": "FN Api",
       "sourceUrl": "https://prod.fn-api.cc/v1/quests?lang=it"
     }
