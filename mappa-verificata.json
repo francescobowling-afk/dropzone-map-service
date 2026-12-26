@@ -1,37 +1,37 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-26T12:37:34.182974+00:00",
-  "lastSuccessfulDataAt": "2026-12-26T12:37:34.182974+00:00",
+  "generatedAt": "2026-12-26T21:30:05.275992+00:00",
+  "lastSuccessfulDataAt": "2026-12-26T21:30:05.275992+00:00",
   "sourceStatus": {
     "npc": {
       "ok": false,
-      "checkedAt": "2026-12-26T12:37:34.182974+00:00",
+      "checkedAt": "2026-12-26T21:30:05.275992+00:00",
       "error": "Nessuna API NPC automatica configurata; controllare npcCurated per le schede editoriali"
     },
     "map": {
       "ok": true,
-      "checkedAt": "2026-12-26T12:37:34.182974+00:00",
+      "checkedAt": "2026-12-26T21:30:05.275992+00:00",
       "count": 44
     },
     "quests": {
       "ok": true,
-      "checkedAt": "2026-12-26T12:37:34.182974+00:00",
+      "checkedAt": "2026-12-26T21:30:05.275992+00:00",
       "count": 1200
     },
     "curated": {
       "ok": true,
-      "checkedAt": "2026-12-26T12:37:34.182974+00:00",
+      "checkedAt": "2026-12-26T21:30:05.275992+00:00",
       "count": 0
     },
     "npcCurated": {
       "ok": true,
-      "checkedAt": "2026-12-26T12:37:34.182974+00:00",
+      "checkedAt": "2026-12-26T21:30:05.275992+00:00",
       "count": 0,
       "mode": "schede editoriali, non feed automatico"
     },
     "hiddenCurated": {
       "ok": true,
-      "checkedAt": "2026-12-26T12:37:34.182974+00:00",
+      "checkedAt": "2026-12-26T21:30:05.275992+00:00",
       "count": 0
     }
   },
@@ -4233,6 +4233,78 @@
       "name": "Completa incarichi Spaniel da spiaggia",
       "description": "Completa incarichi Spaniel da spiaggia",
       "searchHint": "Completa incarichi Spaniel da spiaggia",
+      "source": "FN Api",
+      "sourceUrl": "https://prod.fn-api.cc/v1/quests?lang=it"
+    },
+    {
+      "id": "quest:quest:quest_bingobush_progression_q01",
+      "kind": "Obiettivi",
+      "name": "Ottieni punti Mascotte con Gollum",
+      "description": "Ottieni punti Mascotte con Gollum",
+      "searchHint": "Ottieni punti Mascotte con Gollum",
+      "source": "FN Api",
+      "sourceUrl": "https://prod.fn-api.cc/v1/quests?lang=it"
+    },
+    {
+      "id": "quest:quest:quest_bingobush_progression_q02",
+      "kind": "Obiettivi",
+      "name": "Ottieni punti Mascotte con Gollum",
+      "description": "Ottieni punti Mascotte con Gollum",
+      "searchHint": "Ottieni punti Mascotte con Gollum",
+      "source": "FN Api",
+      "sourceUrl": "https://prod.fn-api.cc/v1/quests?lang=it"
+    },
+    {
+      "id": "quest:quest:quest_bingobush_progression_q03",
+      "kind": "Obiettivi",
+      "name": "Ottieni punti Mascotte con Gollum",
+      "description": "Ottieni punti Mascotte con Gollum",
+      "searchHint": "Ottieni punti Mascotte con Gollum",
+      "source": "FN Api",
+      "sourceUrl": "https://prod.fn-api.cc/v1/quests?lang=it"
+    },
+    {
+      "id": "quest:quest:quest_bingobush_progression_q04",
+      "kind": "Obiettivi",
+      "name": "Ottieni punti Mascotte con Gollum",
+      "description": "Ottieni punti Mascotte con Gollum",
+      "searchHint": "Ottieni punti Mascotte con Gollum",
+      "source": "FN Api",
+      "sourceUrl": "https://prod.fn-api.cc/v1/quests?lang=it"
+    },
+    {
+      "id": "quest:quest:quest_bingobush_vopunchcard_q01",
+      "kind": "Obiettivi",
+      "name": "Completa incarichi Gollum",
+      "description": "Completa incarichi Gollum",
+      "searchHint": "Completa incarichi Gollum",
+      "source": "FN Api",
+      "sourceUrl": "https://prod.fn-api.cc/v1/quests?lang=it"
+    },
+    {
+      "id": "quest:quest:quest_bingobush_vopunchcard_q02",
+      "kind": "Obiettivi",
+      "name": "Completa incarichi Gollum",
+      "description": "Completa incarichi Gollum",
+      "searchHint": "Completa incarichi Gollum",
+      "source": "FN Api",
+      "sourceUrl": "https://prod.fn-api.cc/v1/quests?lang=it"
+    },
+    {
+      "id": "quest:quest:quest_bingobush_vopunchcard_q03",
+      "kind": "Obiettivi",
+      "name": "Completa incarichi Gollum",
+      "description": "Completa incarichi Gollum",
+      "searchHint": "Completa incarichi Gollum",
+      "source": "FN Api",
+      "sourceUrl": "https://prod.fn-api.cc/v1/quests?lang=it"
+    },
+    {
+      "id": "quest:quest:quest_bingobush_vopunchcard_q04",
+      "kind": "Obiettivi",
+      "name": "Completa incarichi Gollum",
+      "description": "Completa incarichi Gollum",
+      "searchHint": "Completa incarichi Gollum",
       "source": "FN Api",
       "sourceUrl": "https://prod.fn-api.cc/v1/quests?lang=it"
     },
@@ -11289,78 +11361,6 @@
       "name": "Danneggia giocatori a Periferia Astrale o Boschetto Bisunto",
       "description": "Danneggia giocatori a Periferia Astrale o Boschetto Bisunto",
       "searchHint": "Danneggia giocatori a Periferia Astrale o Boschetto Bisunto",
-      "source": "FN Api",
-      "sourceUrl": "https://prod.fn-api.cc/v1/quests?lang=it"
-    },
-    {
-      "id": "quest:quest:quest_figment_daily_damage_tiltedrow",
-      "kind": "Obiettivi",
-      "name": "Danneggia giocatori a Pinnacoli Pendenti o Corso Commercio",
-      "description": "Danneggia giocatori a Pinnacoli Pendenti o Corso Commercio",
-      "searchHint": "Danneggia giocatori a Pinnacoli Pendenti o Corso Commercio",
-      "source": "FN Api",
-      "sourceUrl": "https://prod.fn-api.cc/v1/quests?lang=it"
-    },
-    {
-      "id": "quest:quest:quest_figment_daily_damage_wailingdepot",
-      "kind": "Obiettivi",
-      "name": "Danneggia giocatori a Bosco Blaterante o Sprofondo Stantio",
-      "description": "Danneggia giocatori a Bosco Blaterante o Sprofondo Stantio",
-      "searchHint": "Danneggia giocatori a Bosco Blaterante o Sprofondo Stantio",
-      "source": "FN Api",
-      "sourceUrl": "https://prod.fn-api.cc/v1/quests?lang=it"
-    },
-    {
-      "id": "quest:quest:quest_figment_daily_destroy_structures",
-      "kind": "Obiettivi",
-      "name": "Distruggi oggetti o strutture",
-      "description": "Distruggi oggetti o strutture",
-      "searchHint": "Distruggi oggetti o strutture",
-      "source": "FN Api",
-      "sourceUrl": "https://prod.fn-api.cc/v1/quests?lang=it"
-    },
-    {
-      "id": "quest:quest:quest_figment_daily_elim_assaultriflesmg",
-      "kind": "Obiettivi",
-      "name": "Elimina un giocatore con un fucile d'assalto o una mitraglietta",
-      "description": "Elimina un giocatore con un fucile d'assalto o una mitraglietta",
-      "searchHint": "Elimina un giocatore con un fucile d'assalto o una mitraglietta",
-      "source": "FN Api",
-      "sourceUrl": "https://prod.fn-api.cc/v1/quests?lang=it"
-    },
-    {
-      "id": "quest:quest:quest_figment_daily_elim_pistolsmg",
-      "kind": "Obiettivi",
-      "name": "Elimina un giocatore con una pistola o mitraglietta",
-      "description": "Elimina un giocatore con una pistola o mitraglietta",
-      "searchHint": "Elimina un giocatore con una pistola o mitraglietta",
-      "source": "FN Api",
-      "sourceUrl": "https://prod.fn-api.cc/v1/quests?lang=it"
-    },
-    {
-      "id": "quest:quest:quest_figment_daily_elim_shotgunsniper",
-      "kind": "Obiettivi",
-      "name": "Elimina un giocatore con un fucile pesante o un fucile di precisione",
-      "description": "Elimina un giocatore con un fucile pesante o un fucile di precisione",
-      "searchHint": "Elimina un giocatore con un fucile pesante o un fucile di precisione",
-      "source": "FN Api",
-      "sourceUrl": "https://prod.fn-api.cc/v1/quests?lang=it"
-    },
-    {
-      "id": "quest:quest:quest_figment_daily_gainshields_differentmatches",
-      "kind": "Obiettivi",
-      "name": "Ottieni scudi in partite diverse",
-      "description": "Ottieni scudi in partite diverse",
-      "searchHint": "Ottieni scudi in partite diverse",
-      "source": "FN Api",
-      "sourceUrl": "https://prod.fn-api.cc/v1/quests?lang=it"
-    },
-    {
-      "id": "quest:quest:quest_figment_daily_gainshields_flushfactorymire",
-      "kind": "Obiettivi",
-      "name": "Ottieni scudi a Laboratorio della Latrina o Putrido Pantano",
-      "description": "Ottieni scudi a Laboratorio della Latrina o Putrido Pantano",
-      "searchHint": "Ottieni scudi a Laboratorio della Latrina o Putrido Pantano",
       "source": "FN Api",
       "sourceUrl": "https://prod.fn-api.cc/v1/quests?lang=it"
     }
