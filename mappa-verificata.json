@@ -1,37 +1,37 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2027-01-01T05:50:13.425725+00:00",
-  "lastSuccessfulDataAt": "2027-01-01T05:50:13.425725+00:00",
+  "generatedAt": "2027-01-01T14:40:28.350695+00:00",
+  "lastSuccessfulDataAt": "2027-01-01T14:40:28.350695+00:00",
   "sourceStatus": {
     "npc": {
       "ok": false,
-      "checkedAt": "2027-01-01T05:50:13.425725+00:00",
+      "checkedAt": "2027-01-01T14:40:28.350695+00:00",
       "error": "Nessuna API NPC automatica configurata; controllare npcCurated per le schede editoriali"
     },
     "map": {
       "ok": true,
-      "checkedAt": "2027-01-01T05:50:13.425725+00:00",
+      "checkedAt": "2027-01-01T14:40:28.350695+00:00",
       "count": 44
     },
     "quests": {
       "ok": true,
-      "checkedAt": "2027-01-01T05:50:13.425725+00:00",
+      "checkedAt": "2027-01-01T14:40:28.350695+00:00",
       "count": 1200
     },
     "curated": {
       "ok": true,
-      "checkedAt": "2027-01-01T05:50:13.425725+00:00",
+      "checkedAt": "2027-01-01T14:40:28.350695+00:00",
       "count": 0
     },
     "npcCurated": {
       "ok": true,
-      "checkedAt": "2027-01-01T05:50:13.425725+00:00",
+      "checkedAt": "2027-01-01T14:40:28.350695+00:00",
       "count": 0,
       "mode": "schede editoriali, non feed automatico"
     },
     "hiddenCurated": {
       "ok": true,
-      "checkedAt": "2027-01-01T05:50:13.425725+00:00",
+      "checkedAt": "2027-01-01T14:40:28.350695+00:00",
       "count": 0
     }
   },
